@@ -1,7 +1,7 @@
 package _02_boolean._1_sleepy_head;
 
-import javax.swing.JOptionPane;
-import org.jointheleague.graphical.robot.Robot;
+	import javax.swing.JOptionPane;
+	import org.jointheleague.graphical.robot.Robot;
 
 public class SleepyHead {
 

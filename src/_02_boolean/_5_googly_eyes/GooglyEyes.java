@@ -12,7 +12,8 @@ import processing.core.PImage;
  * 
  * 2. Declare a variable for the image:
  *    PImage face;
- * 
+ *    
+
  * 3. In your setup() method, import your image using the following code:
  *    face = loadImage("face.jpg");
  * 
@@ -49,14 +50,23 @@ public class GooglyEyes extends PApplet {
     
     @Override
     public void setup() {
-
+    	face = loadImage("face.png");
+    	face.resize(WIDTH,HEIGHT);
+    	background(face);
     }
 
     @Override
     public void draw() {
-
+    background(face);
+    fill(255,255,255);
+    ellipse(360,345, 50,50);
+    ellipse(525,345,50,50);
+    fill(0,0,0);
+    ellipse(mouseX,mouseY,10,10);
+    ellipse(mouseX+165,mouseY,10,10);
     }
-
+// y = mx+b, y2=m2x2+b2
+// circle- x
     static public void main(String[] args) {
         PApplet.main(GooglyEyes.class.getName());
     }

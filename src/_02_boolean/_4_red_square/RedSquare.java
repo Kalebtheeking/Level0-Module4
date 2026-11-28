@@ -32,17 +32,24 @@ public class RedSquare {
 		
 		// 2. Initialize isRed to true instead of false and run the program 
 		//    again.
-		
+		isRed = true;
+		isSquare = true;
 		// 3. Write an else if statement after the if statement that calls 
 		//    drawBlueSquare if isRed is false AND isSquare is true. 
 		//    Hint: Use ! and &&.
-		
+		if(!isRed && isSquare) {
+			drawBlueSquare();
+		}
 		// 4. Write an else if statement that calls drawRedTriangle() if isRed
 		//    is true and isSquare is false.
-		
+		if(isRed && !isSquare) {
+			drawRedTriangle();
+		}
 		// 5. Write an else if statement that calls drawBlueTriangle if both
 		//    isRed and isSquare are false.
-		
+		if(!isRed && !isSquare) {
+			drawBlueTriangle();
+		}
 		// 6. Keep rerunning your program, initializing isRed and isSquare to 
 		//    different values until you've seen a red square, red triangle, 
 		//    blue square and blue triangle drawn.
