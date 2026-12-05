@@ -5,6 +5,7 @@ import java.io.File;
 import javax.sound.sampled.AudioInputStream;
 import javax.sound.sampled.AudioSystem;
 import javax.sound.sampled.Clip;
+import javax.swing.JOptionPane;
 
 import processing.core.PApplet;
 import processing.core.PImage;
@@ -38,26 +39,37 @@ import processing.core.PImage;
  *      playWhoohoo() method, otherwise call the playDoh() method.
  */
 public class WheresWaldo extends PApplet {
-    static final int WIDTH = 600;
-    static final int HEIGHT = 400;
+    static final int WIDTH = 690;
+    static final int HEIGHT = 886;
 
     PImage waldo;
 
     @Override
     public void settings() {
         size(WIDTH, HEIGHT);
+        
     }
 
     @Override
     public void setup() {
-        
+    	 waldo = loadImage("walldo.png");
+    	 waldo.resize(WIDTH, HEIGHT);
+    	 background(waldo);
     }
 
     @Override
     public void draw() {
-        
+    	if (mousePressed) {
+    		if(mouseX>633 & mouseX<662 & mouseY>31 & mouseY<70) {
+    			playWhoohoo();
+    			JOptionPane.showMessageDialog(null, "you found waldo");
+    		}
+    		else {
+    			playDoh();
+    		}
+    	}
     }
-
+//633 31, 662 70
     static public void main(String[] args) {
         PApplet.main(WheresWaldo.class.getName());
     }
